@@ -1,0 +1,45 @@
+# Employee Database and HR Analytics
+
+## Project Overview
+This project focuses on employee database management 
+## Project Objectives
+
+- Manage employee information in a structured database.
+- Analyse department-wise employee distribution.
+- Calculate department-wise monthly salary expenditure.
+- Create HR reports and dashboards.
+- Practise Excel formulas and data analysis.
+
+## Workbook Sheetsand HR analytics using Microsoft Excel. It demonstrates how employee information can be organised, analysed and presented through reports and dashboards.
+
+1. **Employee Database** – Employee information, department, designation, experience and salary details.
+2. **HR Analysis Report** – Department-wise employee count and total monthly salary.
+3. **Pivot Analysis** – Employee headcount and salary analysis using PivotTables.
+4. **HR Dashboard** – Summary metrics and visual representation of HR data.
+5. **Project Summary** – Project objectives, key findings, Excel skills and conclusion.
+
+## Key Findings
+- Total employees: 100
+- Total departments: 6
+- Highest employee count: IT (20 employees)
+- Highest monthly salary expenditure: IT (₹13,04,000)
+- Total monthly salary expenditure: ₹46,14,500
+
+## Excel Skills Used
+- Employee Database Management
+- Data Cleaning and Formatting
+- COUNTIF, SUMIF, AVERAGEIF, COUNTIFS
+- IF and IFERROR
+- VLOOKUP
+- PivotTables
+- Charts and Data Visualisation
+- HR Dashboard and KPI Reporting
+
+## Tools Used
+- Microsoft Excel
+
+## Data Disclaimer
+This project uses fictional employee records created for learning and portfolio demonstration. It does not contain actual company or employee information.
+
+## Conclusion
+This project provided practical experience in employee data management, HR analytics and dashboard creation using Microsoft Excel. It helped develop an understanding of how HR data can support workforce reporting and informed decision-making.
